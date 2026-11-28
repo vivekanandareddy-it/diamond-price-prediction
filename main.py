@@ -75,15 +75,6 @@ html, body, [class*="css"], .stApp {
     margin: 0.35rem 0 1.5rem;
 }
 
-/* ---------- Hero image ---------- */
-[data-testid="stImage"] img {
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
-    border-radius: 12px;
-    border: 1px solid var(--border);
-}
-
 /* ---------- Metrics ---------- */
 [data-testid="stMetric"] {
     background: var(--surface);
@@ -273,7 +264,6 @@ hr { border-color: var(--border) !important; }
 
 @media (max-width: 700px) {
     .main-title { font-size: 1.6rem; }
-    [data-testid="stImage"] img { height: 170px; }
     .result-card { padding: 22px 20px; }
     .result-card h1 { font-size: 2.2rem; }
 }
@@ -295,12 +285,6 @@ st.markdown(
     unsafe_allow_html=True
 )
 
-st.image(
-    "https://images.unsplash.com/photo-1615655114867-d3f0f8f6f1f9?w=1200",
-    use_container_width=True
-)
-
-st.write("")
 
 # =========================
 # METRICS
